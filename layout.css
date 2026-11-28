@@ -1,0 +1,13 @@
+.site-header{background:var(--eb-dark)}
+.site-header .navbar-brand{color:#fff;font-size:1.5rem}
+.site-header .nav-link{color:#f4e3c8;padding:.6rem .9rem}
+.site-header .nav-link:hover,.site-header .nav-link.active{color:#fff;border-bottom:2px solid var(--eb-amber)}
+.hero{background:linear-gradient(rgba(42,26,18,.78),rgba(42,26,18,.78)),url(../img/hero.svg) center/cover;color:#fff;padding:6rem 0}
+.hero h1{color:#fff;font-size:clamp(2.2rem,6vw,4rem)}
+.page-banner{background:var(--eb-brown);color:#fff;padding:3rem 0}
+.page-banner h1{color:#fff}
+section.block{padding:4rem 0}
+.site-footer{background:var(--eb-dark);color:#e8d8bf;padding:3rem 0 1.5rem}
+.site-footer a{color:#f4c28d}
+.site-footer h2{color:#fff;font-size:1.2rem}
+@media (max-width:575.98px){.hero{padding:3.5rem 0}section.block{padding:2.5rem 0}}

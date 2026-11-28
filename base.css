@@ -1,0 +1,11 @@
+:root{--eb-dark:#2a1a12;--eb-brown:#3b2418;--eb-amber:#c8793a;--eb-amber-dk:#9a5520;--eb-cream:#f9f1e4;--eb-ink:#2b2b2b;--bs-primary:#9a5520;--bs-primary-rgb:154,85,32;--bs-link-color:#9a5520;--bs-link-hover-color:#6f3c12}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--eb-ink);background:var(--eb-cream)}
+h1,h2,h3,h4,.navbar-brand{font-family:'Playfair Display',Georgia,serif;font-weight:700;color:var(--eb-brown)}
+.skip-link{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:2000}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--eb-amber);outline-offset:2px}
+.btn-ember{background:var(--eb-amber-dk);color:#fff;border:0;padding:.7rem 1.5rem;border-radius:2rem}
+.btn-ember:hover,.btn-ember:focus{background:#6f3c12;color:#fff}
+img{max-width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
