@@ -30,5 +30,5 @@ Lazy-loaded images (`loading="lazy"`), explicit width/height (no layout shift), 
 Semantic HTML5 (`header`, `nav`, `main`, `section`, `article`, `footer`), skip link, ARIA labels/live regions, `aria-current`, alt text on every image, visible focus, reduced-motion support, labelled form fields with error messages. Unique `<title>` and meta description per page, canonical links, Open Graph tags, JSON-LD structured data (home), readable `.html` URLs, `robots.txt`, `sitemap.xml`.
 
 ## Setup before deploying
-1. Replace `https://example.com` in the HTML, `robots.txt` and `sitemap.xml` with your live domain.
+1. Replace `https://ember-bean-athan.netlify.app` in the HTML, `robots.txt` and `sitemap.xml` with your live domain.
 2. Replace `YOUR_FORM_ID` in `contact.html` with a Formspree (or similar) form endpoint.
